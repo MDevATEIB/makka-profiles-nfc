@@ -1,13 +1,17 @@
 {
   "files": {
-    "main.css": "/makka-profiles-nfc/static/css/main.e725a23d.css",
-    "main.js": "/makka-profiles-nfc/static/js/main.0e70e099.js",
-    "index.html": "/makka-profiles-nfc/index.html",
-    "main.e725a23d.css.map": "/makka-profiles-nfc/static/css/main.e725a23d.css.map",
-    "main.0e70e099.js.map": "/makka-profiles-nfc/static/js/main.0e70e099.js.map"
+    "main.css": "/makka-profiles-nfc/static/css/main.cda420cd.css",
+    "main.js": "/makka-profiles-nfc/static/js/main.eb566544.js",
+    "static/media/poppins-latin-600-normal.woff2": "/makka-profiles-nfc/static/media/poppins-latin-600-normal.91145014c0350c248ed2.woff2",
+    "static/media/poppins-latin-400-normal.woff2": "/makka-profiles-nfc/static/media/poppins-latin-400-normal.405055dd680fa1dcdfa2.woff2",
+    "static/media/poppins-latin-500-normal.woff2": "/makka-profiles-nfc/static/media/poppins-latin-500-normal.08491d3f7fe7ae88ef44.woff2",
+    "static/media/poppins-latin-ext-400-normal.woff2": "/makka-profiles-nfc/static/media/poppins-latin-ext-400-normal.d7c074a9c34fe9785f69.woff2",
+    "static/media/poppins-latin-ext-600-normal.woff2": "/makka-profiles-nfc/static/media/poppins-latin-ext-600-normal.62a35c4d2c25efed9019.woff2",
+    "static/media/poppins-latin-ext-500-normal.woff2": "/makka-profiles-nfc/static/media/poppins-latin-ext-500-normal.fea4f3e65d3c3d8ebc84.woff2",
+    "index.html": "/makka-profiles-nfc/index.html"
   },
   "entrypoints": [
-    "static/css/main.e725a23d.css",
-    "static/js/main.0e70e099.js"
+    "static/css/main.cda420cd.css",
+    "static/js/main.eb566544.js"
   ]
 }
